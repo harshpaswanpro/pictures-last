@@ -1,10 +1,12 @@
 # Pictures last
 
-Twelve lunch boxes are the same steel box with a different picture on the lid. Before school reopens, some pictures sell out while others stay on the shelf. This project simulates that season and asks when a brand should choose the pictures. You can also place the second order yourself.
+Twelve lunch boxes are the same steel box with a different picture on the lid. Before school reopens, some pictures sell out while others stay on the shelf. This project simulates that season and asks when a brand should choose the pictures. You can also be the buyer: watch four weeks of sales in a 3D shop, tap the shelves to order more, and see your season play out.
 
-**[Open the store](https://harshpaswanpro.github.io/pictures-last/)**
+**[Open the shop](https://harshpaswanpro.github.io/pictures-last/)**
 
-![A store with twelve piles of lunch boxes in front of a school. Four prints are sold out, and a truck is bringing the second order.](assets/store.png)
+![A sunny shop with twelve shelves of lunch boxes, each shelf with a different picture.](assets/shop.jpg)
+
+![The season at the end. Some shelves are full, and others have a red sold out card.](assets/end.jpg)
 
 ## What it found
 
@@ -29,7 +31,8 @@ Twelve lunch boxes are the same steel box with a different picture on the lid. B
 - Nobody knows the popular pictures at the start, so the first boxes are split equally. A plan sees only its own past sales, and a sold-out picture hides how many more people wanted it.
 - The second and third plans use the first-order size that worked best for each of them.
 - If a picture is sold out, 3 in 10 buyers take another one. The rest leave.
-- `web/` runs the same model in the browser. A test checks that it matches Python.
+- `web/model.js` runs the same model in the browser. A test checks that it matches Python.
+- `web/shop.js`, `web/prints.js` and `web/stage.js` build the 3D shop with three.js. Every texture and picture is made in code.
 
 ```
 pip install -e ".[dev]"
