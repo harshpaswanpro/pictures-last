@@ -1,0 +1,24 @@
+# Everything here is made up. I had no company data.
+prints: 12           # pictures on the same steel box
+weeks: 26            # January to June
+demand: 24000        # boxes wanted in an average season
+demand_spread: 0.15  # how much the whole season can differ
+taste: 0.8           # how different the prints are in popularity (0 = all the same)
+drift: 0.4           # how much a print's popularity changes during the season
+peak: 17             # week when most families buy, just before school reopens
+peak_width: 3.5
+peak_height: 1.6
+reopen: 19           # week when school reopens (only used in the picture)
+switch: 0.3          # share of customers who take another print when theirs is sold out
+first_boxes: 0.6     # share of finished boxes in the first order, when a second order is allowed
+first_lids: 0.4      # share of lids printed for the start, when the rest are printed late
+look: 4              # weeks of sales before the first decision
+again: 4             # weeks between later lid decisions
+box_wait: 11         # weeks from ordering a finished box to having it
+lid_wait: 3          # weeks to print a lid and fit it
+price: 1250          # rupees for one box, after tax
+body: 430            # rupees for the plain steel box
+lid: 120             # rupees for the printed lid
+late: 40             # extra rupees for each lid printed late, in small runs
+clear: 350           # rupees for a finished box left at the end
+keep: 0.9            # share of its cost that a plain box is worth next season

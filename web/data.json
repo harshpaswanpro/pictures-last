@@ -1,0 +1,1 @@
+{"config": {"prints": 12, "weeks": 26, "demand": 24000, "demand_spread": 0.15, "taste": 0.8, "drift": 0.4, "peak": 17, "peak_width": 3.5, "peak_height": 1.6, "reopen": 19, "switch": 0.3, "first_boxes": 0.6, "first_lids": 0.4, "look": 4, "again": 4, "box_wait": 11, "lid_wait": 3, "price": 1250, "body": 430, "lid": 120, "late": 40, "clear": 350, "keep": 0.9}}
