@@ -1,5 +1,7 @@
 # Pictures last
 
+> **How many should you make of each print?** Waiting four weeks before ordering the last 40% raised profit by 18%.
+
 Twelve lunch boxes are the same steel box with a different picture on the lid. Before school reopens, some pictures sell out while others stay on the shelf. This project simulates that season and asks when a brand should choose the pictures. You can also be the buyer: watch four weeks of sales in a 3D shop, tap the shelves to order more, and see your season play out.
 
 **[Open the shop](https://harshpaswanpro.github.io/pictures-last/)**
