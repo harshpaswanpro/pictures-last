@@ -48,3 +48,5 @@ All demand, prices, costs and waiting times are made up (`config.yml`). I had no
 The model assumes that only the lid changes and that lids can be printed near the store. It leaves out the cost of money tied up in stock, minimum orders for each picture, and different sizes.
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
